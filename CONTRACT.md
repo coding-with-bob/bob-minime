@@ -10,8 +10,8 @@ experiment, not a general agent platform.
 | --- | --- |
 | Owner | Desired outcome, material product tradeoffs and authorization |
 | MiniMe | Conversation, intent oversight, handoffs and session lifecycle |
-| Architect | Technical planning, detailed review and acceptance |
-| Developer | Implementation as an ordinary CLI agent |
+| Architect | Technical planning, detailed review, release readiness and release evidence acceptance |
+| Developer | Implementation and authorized release as an ordinary CLI agent |
 
 Ground decisions in the owner's request. Treat inferred preferences as proposals;
 leave routine technical choices delegated. The architect may ask MiniMe questions:
@@ -55,6 +55,16 @@ Keep current status current; preserve meaningful failure/recovery evidence witho
 accumulating repeated closure narratives. Ordinary local development does not
 itself authorize deployment, push, production writes, external messages or
 machine-wide changes. Carry forward existing authorization without asking again.
+
+By default, the developer carries out an authorized release using the project's
+own release procedure after the architect accepts the release candidate. The
+architect then reviews the release evidence without automatically repeating the
+checks. MiniMe coordinates these handoffs and preserves the owner's authorization;
+it does not request permission again for an already authorized release. Follow
+the repository's deployment locking and verification requirements regardless of
+which role releases. Use a different release owner only for a concrete need,
+such as coordinating a shared release across parallel tasks; record that choice
+before the handoff. A separate release agent is not part of the default pair.
 
 ## Handoffs and attention
 
