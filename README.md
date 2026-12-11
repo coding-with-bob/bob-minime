@@ -222,3 +222,11 @@ preserved; alias paths cannot locate the private runtime artifacts.
 Raw transcripts, the identifier map and the original pre-publication Git
 history are kept outside the published history. The local `.runs/` and
 `.sessions/` directories are ignored and must remain private.
+
+On 2026-12-11 the twelve rehearsal workspaces (`.runs/*/workspace`) from the
+2026-09-25 to 2026-10-04 runs were deleted. They were disposable synthetic
+repositories created by `experiment.py`; the committed reports already carry
+their results, and a new rehearsal recreates a workspace from the fixture. The
+`final_workspace_commit` recorded in the Codex workflow summary is therefore no
+longer locally verifiable. Raw transcripts and run records under `.runs/` were
+kept.
