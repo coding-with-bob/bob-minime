@@ -123,13 +123,13 @@ Existing conversations retain their uploaded prompts and original working direct
 use a new launch for these changes or an unrelated project. Reopening a session by
 URL continues its existing context. Permission limits still apply.
 
-The checkout lives at `~/dev/bob-minime`. The former `~/dev/minime` path is a
-compatibility symlink to the same checkout so existing session references and
-nested worktree registrations keep resolving. It is not a second repository.
-Keep the alias while those sessions/worktrees need it; public evidence uses
-anonymized paths while private runtime artifacts retain their original paths.
-New sessions use the `bob-minime` agent name and resolved checkout path; existing
-conversations keep their original names.
+The checkout lives at `~/dev/bob-minime`. The former `~/dev/minime` path was a
+compatibility symlink to the same checkout; it was removed on 2026-12-11 because
+no worktree registration or live session depended on it any more. Old runtime
+logs and pre-rename conversations may still mention `~/dev/minime`; those
+references no longer resolve and are not expected to be reopened. Public
+evidence uses anonymized paths while private runtime artifacts retain their
+original paths. Sessions use the `bob-minime` agent name and checkout path.
 
 MiniMe handles coordination; the repository owns the development process.
 Durable task definitions and acceptance stay in the project, while private
